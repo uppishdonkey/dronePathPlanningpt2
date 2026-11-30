@@ -1,0 +1,11 @@
+test,drone,reached,time_s,path_m,landing_err_m,min_obstacle_clearance_m
+Test 1 (prescan),1,False,nan,nan,nan,nan
+Test 1 (prescan),2,False,nan,nan,nan,nan
+Test 1 (prescan),3,False,nan,nan,nan,nan
+Test 1 (prescan),4,False,nan,nan,nan,nan
+Test 1 (prescan),5,False,nan,nan,nan,nan
+Test 2 (onboard lidar),1,True,74.6,39.7,0.08,0.09
+Test 2 (onboard lidar),2,True,22.2,10.9,0.07,0.32
+Test 2 (onboard lidar),3,True,83.5,44.0,0.11,-0.1
+Test 2 (onboard lidar),4,True,46.2,24.7,0.04,0.1
+Test 2 (onboard lidar),5,True,32.0,17.0,0.13,0.1
